@@ -1,0 +1,14 @@
+{
+  "name": "code-review-skill",
+  "owner": {
+    "name": "artificialguybr",
+    "url": "https://github.com/artificialguybr"
+  },
+  "plugins": [
+    {
+      "name": "code-review",
+      "source": "./",
+      "description": "Rigorous multi-dimensional code review: parallel independent lenses over the diff, then an evidence gate so every reported finding carries a concrete failure scenario."
+    }
+  ]
+}

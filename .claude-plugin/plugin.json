@@ -1,0 +1,21 @@
+{
+  "name": "code-review",
+  "description": "Rigorous multi-dimensional code review: parallel independent lenses over the diff, then an evidence gate so every reported finding carries a concrete failure scenario.",
+  "version": "1.0.0",
+  "author": {
+    "name": "artificialguybr",
+    "url": "https://github.com/artificialguybr"
+  },
+  "homepage": "https://github.com/artificialguybr/code-review-skill",
+  "repository": "https://github.com/artificialguybr/code-review-skill",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "pull-request",
+    "code-quality",
+    "security",
+    "performance",
+    "refactoring",
+    "testing"
+  ]
+}
